@@ -32,7 +32,7 @@ async def root():
         "message":        "E-commerce API is running",
         "total_products": count,
         "docs_url":       "/docs",
-        "version":        "1.0.0"
+        "version":        "1.0.1"
     }
 
 
