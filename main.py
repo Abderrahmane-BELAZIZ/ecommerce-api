@@ -8,7 +8,7 @@ from models import Product, ProductUpdate, product_helper
 app = FastAPI(
     title="E-Commerce Products API",
     description="Cloud-deployed REST API backed by MongoDB Atlas",
-    version="1.0.0"
+    version="1.0.1"
 )
 
 
